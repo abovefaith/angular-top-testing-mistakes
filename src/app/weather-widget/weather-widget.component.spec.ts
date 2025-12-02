@@ -1,10 +1,10 @@
-import { beforeEach, expect, it, describe } from "vitest";
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { WeatherWidgetComponent } from './weather-widget.component';
+import { beforeEach, expect, it, describe } from "vitest";
 import { By } from '@angular/platform-browser';
 import { WeatherData } from './types';
 
-describe.only(`WeatherWidgetComponent`, () => {
+describe(`WeatherWidgetComponent`, () => {
     let component: WeatherWidgetComponent;
     let fixture: ComponentFixture<WeatherWidgetComponent>;
 
